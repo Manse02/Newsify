@@ -1,0 +1,51 @@
+.text {
+  text-align: center;
+}
+
+.text2 {
+  font-size: 20px;
+  text-align: center;
+}
+
+.rectangle {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.btn {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 50px;
+}
+.btn1 {
+    padding: 16px;
+    border-radius: 26px;
+    background-color: #eef2ff;
+    width: 150px;
+    text-align: center;
+
+}
+
+.btn2 {
+  padding: 16px;
+  border-radius: 26px;
+  background-color: #21e607;
+  width: 150px;
+  text-align: center;
+  margin-top: 100px;
+  margin-left: 200px;
+}
+
+.green-btn {
+  background-color: #4D861F;
+  color: #fff;
+}
+
+.white-btn {
+  background-color: #ffffff;
+  color: #4D861F;
+  border: 2px solid #4D861F;
+}

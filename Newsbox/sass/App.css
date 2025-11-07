@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+header input {
+  width: 90%;
+  max-width: 350px;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+.category {
+  border-bottom: 1px solid #eee;
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+}
+
+.category-left {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.category .icon {
+  color: #1aa366;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.category .title {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.articles {
+  padding: 0.5rem 1rem 1rem;
+}
+
+article {
+  display: flex;
+  align-items: flex-start;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 0.7rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  margin-bottom: 0.6rem;
+}
+
+.thumb {
+  width: 50px;
+  height: 50px;
+  background: #ddd;
+  border-radius: 6px;
+  margin-right: 0.7rem;
+}
+
+.info h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.info p {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-around;
+  padding: 0.4rem 0;
+}
+
+.bottom-nav button {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #777;
+  font-size: 0.75rem;
+}
+
+.bottom-nav button i {
+  font-size: 1.1rem;
+  margin-bottom: 0.1rem;
+}
+
+.bottom-nav button.active {
+  color: #1aa366;
+}
